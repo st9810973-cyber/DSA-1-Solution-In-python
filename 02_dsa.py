@@ -1,7 +1,7 @@
 def max_area(nums):
     left= 0            #left ko 0 liya
     right=len(nums)-1  #right ko ending liya
-    best=0             #best ko reset kiya(mtlb best ko 0 kiya style k liye reset bol diya)
+    best=0             #best ko reset kiya(mtlb fresh calculation ho sake isliye 0 diya )
     while right>left:  #jab tak right ka index left se bada hai
         y= min(nums[left],nums[right]) # current time me left aur right me se minimum nikalna 
         best=max(best,y*(right-left))#best ki value ko max banaye rakhne ke liye
